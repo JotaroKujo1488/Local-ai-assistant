@@ -6,3 +6,4 @@ venv/
 *.db
 .env
 .vscode/
+telegram-request-bot/
