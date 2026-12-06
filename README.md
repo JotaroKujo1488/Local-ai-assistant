@@ -85,3 +85,13 @@ The application sends chat requests to Ollama at `127.0.0.1` on the same compute
 - The model's speed and answer quality depend on the computer and model size.
 - Memory is a rolling chat history, not a searchable knowledge base or long-term profile.
 - The assistant has no web access or tools that act on the computer.
+
+## Development checks
+
+Run the automated checks with Python's built-in test runner:
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+The checks cover settings validation and persistence, plus SQLite conversation history. They do not call Ollama or require a downloaded model.

@@ -324,7 +324,7 @@ def main() -> int:
             if command == "/settings":
                 show_settings(settings)
                 continue
-            if command.startswith("/set"):
+            if command == "/set" or command.startswith("/set "):
                 handle_set_command(settings, message)
                 continue
             if command == "/models":
